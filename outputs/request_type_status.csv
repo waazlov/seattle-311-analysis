@@ -1,0 +1,277 @@
+service_request_type,status,n
+Illegal Dumping / Needles,Closed,241525
+Abandoned Vehicle,Closed,224063
+Abandoned Vehicle/72hr Parking Ordinance,Closed,222344
+Unauthorized Encampment,Closed,193028
+Parking Enforcement,Closed,163570
+Pothole,Reported,109057
+General Inquiry - Customer Service Bureau,Transferred To Other Dept,102908
+Graffiti,Reported,98861
+Graffiti,Closed,97849
+General Inquiry - Customer Service Bureau,Closed,94782
+General Inquiry - Transportation,Closed,93861
+General Inquiry - City Light,Closed,67869
+Street Sign and Traffic Signal Maintenance,Reported,53288
+Streetlight Maintenance,Reported,42480
+General Inquiry - Customer Service Bureau,Reported,39201
+Parks and Recreation Maintenance,Closed,36021
+Overgrown Vegetation,Closed,34328
+Scooter or Bike Share Issue,Closed,32077
+Illegal Dumping / Needles,Duplicate (Closed),27546
+General Inquiry - Police Department,Closed,25648
+Parking Enforcement,Reported,22921
+General Inquiry - Public Utilities,Closed,21591
+Parking Enforcement,Transferred To Other Dept,18647
+Street Sign Maintenance,Reported,18449
+Clogged Storm Drain,Closed,17532
+Abandoned Vehicle,Closed As Duplicate,16491
+Parking Enforcement,Closed As Duplicate,11712
+Damaged Sidewalk,Reported,10683
+Internet/Cable Issue,Closed,10131
+Traffic Signal Maintenance,Reported,9502
+General Inquiry - Animal Shelter,Closed,9487
+Dead Animal,Closed,9409
+Public Litter and Recycling Cans,Closed,8915
+Parks and Recreation Maintenance,Reported,8460
+Abandoned Vehicle/72hr Parking Ordinance,Open,7686
+Graffiti,Closed As Duplicate,6350
+Unauthorized Encampment,Open,6115
+Abandoned Vehicle,Duplicate (Closed),6030
+General Inquiry - Transportation,New,4346
+Nuisance dogs in a park,Closed,4195
+Seattle Center,Closed,3655
+Animal Noise,Closed,3599
+Illegal Dumping / Needles,Closed As Duplicate,3052
+Illegal Dumping / Needles,Transferred To Other Dept,2955
+Nightlife Noise Complaint,Closed,2888
+Parking Enforcement,Closed -Incomplete Information,2836
+General Inquiry - Transportation,Open,2833
+Overgrown Vegetation,Open,2800
+Graffiti,Duplicate (Closed),2725
+General Inquiry - Transportation,Transferred To Other Dept,2673
+General Inquiry - Customer Service Bureau,Canceled,2664
+General Inquiry - Customer Service Bureau,Closed As Duplicate,2579
+Traffic Calming,Closed,2558
+"Taxi, TNC, or Limousine Complaint or Compliment",Closed,2469
+General Inquiry - Transportation,Reported,2036
+General Inquiry - Police Department,New,2023
+Graffiti,Open,1832
+Graffiti,Closed -Incomplete Information,1814
+General Inquiry - Transportation,Closed As Duplicate,1751
+Bicycle Facility Maintenance,New,1607
+Lost a Pet,Reported,1520
+Parks and Recreation Maintenance,Open,1432
+Street Sign and Traffic Signal Maintenance,Transferred To Other Dept,1358
+General Inquiry - Police Department,Transferred To Other Dept,1352
+General Inquiry - Police Department,Open,1316
+Business Related Complaint,Closed,1313
+Street Sign and Traffic Signal Maintenance,Closed,1273
+Graffiti,Canceled,1233
+General Inquiry - City Light,Closed As Duplicate,1207
+Nightlife Noise Complaint,Transferred To Other Dept,1151
+Abandoned Vehicle,Closed -Incomplete Information,1111
+Found a Pet,Reported,1090
+Abandoned Vehicle/72hr Parking Ordinance,Duplicate (Closed),979
+Pollution Report Form,Closed,952
+Pothole,Transferred To Other Dept,854
+Public Litter and Recycling Cans,Reported,852
+General Inquiry - Public Utilities,Open,796
+Towing Impound Complaint,Closed,750
+Street Sign Maintenance,Transferred To Other Dept,663
+Street Sign Maintenance,Closed,604
+Business Violation of Public Health Requirements,Closed,550
+General Inquiry - Public Utilities,Transferred To Other Dept,549
+Clogged Storm Drain,Transferred To Other Dept,542
+Public Garage or Parking Lot Complaint,Closed,522
+ADA Request (Transportation),Reported,489
+Abandoned Vehicle,Canceled,440
+Safe Routes to School,Reported,439
+Illegal Dumping / Needles,Open,428
+General Inquiry - Animal Shelter,Canceled,425
+Graffiti,Transferred To Other Dept,420
+Overgrown Vegetation,Transferred To Other Dept,412
+Pothole,Closed,401
+Bicycle Facility Maintenance,Closed,397
+Street Sign and Traffic Signal Maintenance,Closed As Duplicate,389
+Abandoned Vehicle/72hr Parking Ordinance,Closed As Duplicate,370
+General Inquiry - Customer Service Bureau,Closed -Incomplete Information,364
+Business Related Complaint,Transferred To Other Dept,356
+Graffiti,New,352
+Damaged Sidewalk,Transferred To Other Dept,342
+Public Litter and Recycling Cans,Closed -Incomplete Information,330
+Public Litter and Recycling Cans,Closed As Duplicate,307
+Pothole,Closed As Duplicate,297
+Towing Complaint - Public Impound,Closed,286
+General Inquiry - Animal Shelter,Duplicate (Closed),280
+Illegal Dumping / Needles,Reported,267
+General Inquiry - Customer Service Bureau,Open,263
+Parks and Recreation Maintenance,New,249
+Abandoned Vehicle/72hr Parking Ordinance,Canceled,242
+"Feedback about the Find It, Fix It mobile app",Closed,241
+General Inquiry - Transportation,Canceled,227
+General Inquiry - City Light,Closed -Incomplete Information,221
+General Inquiry - Transportation,Closed -Incomplete Information,214
+Snow and Ice,Closed,203
+Abandoned Vehicle,Transferred To Other Dept,199
+Feedback about the Customer Service Requests Portal,Closed,194
+Traffic Signal Maintenance,Transferred To Other Dept,185
+General Inquiry - City Light,Open,178
+Nightlife Noise Complaint,Closed As Duplicate,178
+Wireless or Small Cell Issue,Closed,177
+Traffic Signal Maintenance,Closed,165
+Clogged Storm Drain,Reported,142
+Overgrown Vegetation,Closed As Duplicate,130
+General Inquiry - Animal Shelter,Closed -Incomplete Information,126
+Parking Enforcement,Canceled,124
+Abandoned Vehicle/72hr Parking Ordinance,Closed -Incomplete Information,105
+Abandoned Vehicle/72hr Parking Ordinance,Transferred To Other Dept,102
+Clogged Storm Drain,Closed As Duplicate,102
+Dead Animal,Canceled,101
+General Inquiry - Customer Service Bureau,Duplicate (Closed),98
+General Inquiry - Police Department,Closed -Incomplete Information,91
+Graffiti,Duplicate (Open),88
+Damaged Sidewalk,Closed,85
+Seattle Center,Open,84
+General Inquiry - Police Department,Canceled,82
+Clogged Storm Drain,Open,80
+"Feedback about the Find It, Fix It mobile app",Canceled,75
+"Taxi, TNC, or Limousine Complaint or Compliment",Closed -Incomplete Information,72
+Public Litter and Recycling Cans,Open,71
+Bicycle Facility Maintenance,Transferred To Other Dept,69
+Traffic Calming,Closed As Duplicate,69
+Animal Noise,Canceled,68
+Nightlife Noise Complaint,Closed -Incomplete Information,64
+Overgrown Vegetation,Reported,61
+General Inquiry - City Light,Canceled,59
+General Inquiry - City Light,Transferred To Other Dept,59
+Street Sign and Traffic Signal Maintenance,Open,56
+Illegal Dumping / Needles,Duplicate (Open),55
+Illegal Dumping / Needles,Canceled,54
+Scooter or Bike Share Issue,Open,53
+Clogged Storm Drain,Closed -Incomplete Information,51
+Business Related Complaint,Closed As Duplicate,50
+General Inquiry - Police Department,Closed As Duplicate,50
+Pothole,Open,47
+Unauthorized Encampment,Closed As Duplicate,47
+Pothole,Closed -Incomplete Information,46
+ADA Request (Transportation),Closed,43
+ADA Request (Transportation),Transferred To Other Dept,43
+Bicycle Facility Maintenance,Canceled,42
+"Taxi, TNC, or Limousine Complaint or Compliment",Transferred To Other Dept,41
+Seattle Center,Canceled,40
+General Inquiry - Animal Shelter,Reported,39
+Internet/Cable Issue,Closed As Duplicate,39
+Snow and Ice,Transferred To Other Dept,39
+Safe Routes to School,Closed,35
+Pothole,Canceled,34
+General Inquiry - Animal Shelter,Closed As Duplicate,32
+General Inquiry - Public Utilities,Closed As Duplicate,32
+Overgrown Vegetation,Closed -Incomplete Information,32
+Street Sign Maintenance,Open,32
+Streetlight Maintenance,Closed,29
+Abandoned Vehicle,Open,26
+Traffic Calming,Reported,24
+Nuisance dogs in a park,Closed As Duplicate,21
+Public Garage or Parking Lot Complaint,Transferred To Other Dept,21
+Street Sign and Traffic Signal Maintenance,Closed -Incomplete Information,20
+Internet/Cable Issue,Closed -Incomplete Information,19
+Towing Impound Complaint,Closed As Duplicate,17
+Overgrown Vegetation,Canceled,16
+Street Sign Maintenance,Closed As Duplicate,16
+Business Related Complaint,Closed -Incomplete Information,14
+Nightlife Noise Complaint,Open,14
+Nuisance dogs in a park,Canceled,14
+Public Utilities Direct Mail Opt Out,Closed,14
+"Taxi, TNC, or Limousine Complaint or Compliment",Closed As Duplicate,14
+Clogged Storm Drain,Canceled,13
+Found a Pet,Closed,13
+General Inquiry - City Light,New,13
+Damaged Sidewalk,Closed As Duplicate,12
+Damaged Sidewalk,Open,12
+Nightlife Noise Complaint,Canceled,12
+Public Litter and Recycling Cans,Transferred To Other Dept,12
+General Inquiry - Customer Service Bureau,New,11
+Snow and Ice,Closed As Duplicate,11
+"Taxi, TNC, or Limousine Complaint or Compliment",Open,11
+Parks and Recreation Maintenance,Canceled,10
+Dead Animal,Closed -Incomplete Information,9
+Public Litter and Recycling Cans,Canceled,9
+Street Sign Maintenance,Canceled,9
+Animal Noise,Closed As Duplicate,8
+Bicycle Facility Maintenance,Closed As Duplicate,8
+"Feedback about the Find It, Fix It mobile app",Closed As Duplicate,8
+General Inquiry - Public Utilities,Canceled,8
+Illegal Dumping / Needles,Closed -Incomplete Information,8
+Street Sign and Traffic Signal Maintenance,Canceled,8
+Traffic Signal Maintenance,Open,8
+Bicycle Facility Maintenance,Open,7
+General Inquiry - Public Utilities,New,7
+Public Garage or Parking Lot Complaint,Closed As Duplicate,7
+Seattle Center,Closed As Duplicate,7
+Wireless or Small Cell Issue,Canceled,7
+Internet/Cable Issue,Canceled,6
+"Taxi, TNC, or Limousine Complaint or Compliment",Canceled,6
+Towing Impound Complaint,Closed -Incomplete Information,6
+Traffic Calming,Canceled,6
+Traffic Calming,Transferred To Other Dept,6
+Wireless or Small Cell Issue,Closed -Incomplete Information,6
+Wireless or Small Cell Issue,Closed As Duplicate,6
+Abandoned Vehicle/72hr Parking Ordinance,Reported,5
+Dead Animal,Closed As Duplicate,5
+General Inquiry - City Light,Reported,5
+Public Garage or Parking Lot Complaint,Open,5
+Traffic Calming,Closed -Incomplete Information,5
+ADA Request (Transportation),Open,4
+Damaged Sidewalk,Canceled,4
+Dead Animal,Transferred To Other Dept,4
+General Inquiry - Animal Shelter,Transferred To Other Dept,4
+General Inquiry - Public Utilities,Closed -Incomplete Information,4
+Internet/Cable Issue,Transferred To Other Dept,4
+Animal Noise,Closed -Incomplete Information,3
+Business Related Complaint,New,3
+Nuisance dogs in a park,Closed -Incomplete Information,3
+Nuisance dogs in a park,Transferred To Other Dept,3
+Parks and Recreation Maintenance,Closed As Duplicate,3
+Scooter or Bike Share Issue,Closed As Duplicate,3
+Street Sign Maintenance,Closed -Incomplete Information,3
+Towing Impound Complaint,Open,3
+Towing Impound Complaint,Transferred To Other Dept,3
+ADA Request (Transportation),Canceled,2
+Abandoned Vehicle,Reported,2
+Business Related Complaint,Canceled,2
+Business Related Complaint,Open,2
+Dead Animal,Open,2
+Feedback about the Customer Service Requests Portal,Closed -Incomplete Information,2
+General Inquiry - Customer Service Bureau,Duplicate (Open),2
+Internet/Cable Issue,Open,2
+Safe Routes to School,Open,2
+Safe Routes to School,Transferred To Other Dept,2
+Scooter or Bike Share Issue,Canceled,2
+Scooter or Bike Share Issue,Closed -Incomplete Information,2
+Seattle Center,Closed -Incomplete Information,2
+Towing Complaint - Public Impound,Closed As Duplicate,2
+Towing Impound Complaint,Canceled,2
+Traffic Signal Maintenance,Canceled,2
+Wireless or Small Cell Issue,Transferred To Other Dept,2
+Damaged Sidewalk,Closed -Incomplete Information,1
+Dead Animal,Reported,1
+"Feedback about the Find It, Fix It mobile app",Closed -Incomplete Information,1
+Found a Pet,Closed -Incomplete Information,1
+Found a Pet,Transferred To Other Dept,1
+General Inquiry - City Light,Duplicate (Closed),1
+Internet/Cable Issue,Reported,1
+Lost a Pet,Closed,1
+Parking Enforcement,Open,1
+Parks and Recreation Maintenance,Transferred To Other Dept,1
+Pollution Report Form,New,1
+Public Garage or Parking Lot Complaint,Canceled,1
+Public Garage or Parking Lot Complaint,Closed -Incomplete Information,1
+Safe Routes to School,Closed As Duplicate,1
+Seattle Center,New,1
+Seattle Center,Transferred To Other Dept,1
+Streetlight Maintenance,Closed As Duplicate,1
+Towing Complaint - Public Impound,Closed -Incomplete Information,1
+Traffic Calming,Open,1
+Unauthorized Encampment,Canceled,1
+Unauthorized Encampment,Transferred To Other Dept,1
+Wireless or Small Cell Issue,Open,1
