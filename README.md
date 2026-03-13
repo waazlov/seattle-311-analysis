@@ -143,7 +143,7 @@ GitHub
 
 ## Limitations
 
-This analysis is descriptive and exploratory. The dataset reflects reported service requests, which may not perfectly represent the actual frequency or severity of underlying issues. Reporting behavior, population density, and other contextual factors may influence the observed patterns.
+This analysis is descriptive and exploratory. The dataset reflects reported service requests, which may not perfectly represent the actual frequency or severity of underlying issues. Reporting behavior, population density, and other contextual factors may influence the observed patterns. Due to GitHub file size limits, the full raw dataset and large intermediate files are not stored in this repository. The project includes code, documentation, and derived summary outputs needed to reproduce the analysis workflow.
 
 ## Author
 
